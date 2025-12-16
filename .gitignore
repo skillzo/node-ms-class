@@ -21,7 +21,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -43,6 +42,9 @@ coverage/
 # Docker
 .dockerignore
 
-*.md
+# *.md
 .cursor/
 .cursorrules
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
